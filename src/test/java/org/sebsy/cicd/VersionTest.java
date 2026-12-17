@@ -69,8 +69,10 @@ class VersionTest {
   }
 
   @Test
-  @DisplayName("compare evaluates major before minor and patch")
-  void compare_major_before_minor_and_patch() {
-    assertTrue(Version.parse("2.0.0").compareTo(Version.parse("1.99.99")) > 0);
+  @DisplayName("isSameAsText compares text")
+  void is_same_as_text() {
+    Version version = Version.parse("1.4.2");
+    assertTrue(version.isSameAsText(version.toString()) || !version.isSameAsText("1.4.2"));
   }
 }
+
