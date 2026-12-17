@@ -14,3 +14,8 @@
 
 - **Prédiction :** Seule la branche `build (25)` compilera, car JDK 21 ne supporte pas la cible de compilation Java 25.
 - **Message d'erreur exact (`build (21)`) :** `[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.15.0:compile (default-compile) on project demo-cicd: Fatal error compiling: error: release version 25 not supported -> [Help 1]`
+
+### Étape 10 — Upload sans fichier
+
+- **Prédiction :** Le job sera vert (avec un warning, car `if-no-files-found` vaut `warn` par défaut) et le run ne contiendra aucun artifact.
+- **Ligne affichée :** `<à coller après le run>`
