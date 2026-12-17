@@ -9,3 +9,7 @@
 - **Cache 1er run :** `maven cache is not found`
 - **Cache 2e run :** `Cache restored from key: setup-java-Linux-x64-maven-d487742443d557c93d7fb93a80484cbf4450c57ce808688bc68ea41629cddc6f`
 - **Cause :** Le premier run ne disposait d'aucun cache et l'a créé en fin de job, alors que le second a restauré l'archive existante (~23 MB) ; le projet étant très léger, les deux durées restent proches (le temps de téléchargement/restauration du cache s'équilibre).
+
+### Étape 7 — Échec volontaire (release 25)
+
+- **Prédiction :** Seule la branche `build (25)` compilera, car JDK 21 ne supporte pas la cible de compilation Java 25.
