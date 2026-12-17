@@ -29,6 +29,14 @@ class VersionTest {
   }
 
   @Test
+  @DisplayName("a patch bump increments only the patch")
+  void next_patch_increments_patch() {
+    Version next = Version.parse("1.4.2").nextPatch();
+
+    assertEquals("1.4.3", next.toString());
+  }
+
+  @Test
   @DisplayName("versions compare number by number, not as text")
   void compare_is_numeric() {
     assertTrue(Version.parse("1.10.0").compareTo(Version.parse("1.9.0")) > 0);

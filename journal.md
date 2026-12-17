@@ -19,3 +19,9 @@
 
 - **Prédiction :** Le job sera vert (avec un warning, car `if-no-files-found` vaut `warn` par défaut) et le run ne contiendra aucun artifact.
 - **Ligne affichée :** `<à coller après le run>`
+
+### TP 08 — Étape 7 : Seuil de couverture JaCoCo (80 %)
+
+- **Prédiction :** <ta prédiction en 1 phrase>
+- **Verdict JaCoCo :** `[WARNING] Rule violated for class org.sebsy.cicd.Version: instructions covered ratio is 0.75, but expected minimum is 0.80`
+- **Écart :** <à compléter après ouverture du rapport HTML>
