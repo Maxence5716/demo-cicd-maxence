@@ -1,5 +1,7 @@
 [![CI](https://github.com/Maxence5716/demo-cicd-maxence/actions/workflows/ci.yml/badge.svg)](https://github.com/Maxence5716/demo-cicd-maxence/actions/workflows/ci.yml)
 
+[![CI](https://github.com/Maxence5716/demo-cicd-maxence/actions/workflows/ci.yml/badge.svg)](https://github.com/Maxence5716/demo-cicd-maxence/actions/workflows/ci.yml)
+
 # demo-cicd — projet de départ du module CI/CD
 
 Service Java minimal : il sert à faire tourner une chaîne d'intégration, pas à impressionner. Vous

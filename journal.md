@@ -18,4 +18,4 @@
 ### Étape 10 — Upload sans fichier
 
 - **Prédiction :** Le job sera vert (avec un warning, car `if-no-files-found` vaut `warn` par défaut) et le run ne contiendra aucun artifact.
-- **Ligne affichée :** `<à coller après le run>`
+- **Ligne affichée :** `No files were found with the provided path: dossier-inexistant/*.jar. No artifacts will be uploaded.`
