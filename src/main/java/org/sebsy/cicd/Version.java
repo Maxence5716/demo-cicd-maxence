@@ -60,4 +60,7 @@ public Version nextMajor() {
   public String toString() {
     return major + "." + minor + "." + patch;
   }
+  public boolean isSameAsText(String other) {
+    return toString() == other;
+  }
 }
