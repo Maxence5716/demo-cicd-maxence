@@ -39,4 +39,30 @@ class VersionTest {
   void parse_rejects_garbage() {
     assertThrows(IllegalArgumentException.class, () -> Version.parse("1.4"));
   }
+
+  @Test
+  @DisplayName("a major bump resets minor and patch")
+  void nextMajor_shouldIncrementMajorAndResetMinorAndPatch() {
+    // Arrange
+    Version version = Version.parse("1.4.2");
+
+    // Act
+    Version next = version.nextMajor();
+
+    // Assert
+    assertEquals("2.0.0", next.toString());
+  }
+
+  @Test
+  @DisplayName("parse handles 0.0.0")
+  void parse_handles_zero_version() {
+    Version version = Version.parse("0.0.0");
+    assertEquals("0.0.0", version.toString());
+  }
+
+  @Test
+  @DisplayName("compare evaluates major before minor and patch")
+  void compare_major_before_minor_and_patch() {
+    assertTrue(Version.parse("2.0.0").compareTo(Version.parse("1.99.99")) > 0);
+  }
 }
