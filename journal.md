@@ -13,3 +13,4 @@
 ### Étape 7 — Échec volontaire (release 25)
 
 - **Prédiction :** Seule la branche `build (25)` compilera, car JDK 21 ne supporte pas la cible de compilation Java 25.
+- **Message d'erreur exact (`build (21)`) :** `[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.15.0:compile (default-compile) on project demo-cicd: Fatal error compiling: error: release version 25 not supported -> [Help 1]`
